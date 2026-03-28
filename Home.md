@@ -165,8 +165,4 @@ _Важно: лучше взять меньшую модель, которая �
 
 
 
-> **Нужен совет, как правильно пользоваться нейросетями?**
-[![Курс КФУ](https://img.shields.io/badge/📚-Курс_КФУ-blue)](https://edu.kpfu.ru/course/section.php?id=76191)
-
-
 ### [🔴 Следующая страница](https://github.com/Anorwed/vkr/wiki/2-%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA-%D0%BD%D0%B0-%D1%83%D0%B4%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D0%BE%D0%BC-%D1%81%D0%B5%D1%80%D0%B2%D0%B5%D1%80%D0%B5)
