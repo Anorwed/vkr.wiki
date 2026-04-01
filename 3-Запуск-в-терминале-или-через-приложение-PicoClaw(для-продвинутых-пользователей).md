@@ -17,7 +17,7 @@ _Можете пропустить, только для энтузиастов_
 ‼️ **Пользователям в РФ**: Рекомендуется включить VPN перед началом, если планируется использовать Telegram.
 
 1.1 **Установите Termux** — [скачать APK](https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3+github-debug_universal.apk)
-> 1.2 *Установка Picoclaw* — [GitHub](https://github.com/sipeed/picoclaw_fui/releases/latest/download/picoclaw_fui-android-international-universal.apk)
+> 1.2 *Альтернатива — установка PicoClaw* — [GitHub](https://github.com/sipeed/picoclaw_fui/releases/latest/download/picoclaw_fui-android-international-universal.apk)
 2. **Создайте бота в Telegram** — напишите [@BotFather](https://t.me/BotFather), получите токен
 3. **Получите API-ключ Gemini** — [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys)
 
