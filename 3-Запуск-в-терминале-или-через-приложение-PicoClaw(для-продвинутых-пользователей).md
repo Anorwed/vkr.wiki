@@ -2,7 +2,7 @@
 
 _Можете пропустить, только для энтузиастов_
 
-**Разверните личного AI-ассистента Gemini 2.5 flash на любом Android-устройстве с выводом в Telegram.**
+**Разверните личного AI-ассистента Gemini 2.5 flash на любом Android-устройстве с выводом в Telegram или приложении.**
 Данная версия не запускает никаких локальных ИИ-моделей, используя бесплатный API от Google
 
 #### Требования
@@ -14,13 +14,14 @@ _Можете пропустить, только для энтузиастов_
 
 #### 🔧 Подготовка
 
-‼️ **Пользователям в РФ**: Рекомендуется включить VPN перед началом.
+‼️ **Пользователям в РФ**: Рекомендуется включить VPN перед началом, если планируется использовать Telegram.
 
-1. **Установите Termux** — [скачать APK](https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3+github-debug_universal.apk)
+1.1 **Установите Termux** — [скачать APK](https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3+github-debug_universal.apk)
+1.2 *Установка Picoclaw* — [GitHub](https://github.com/sipeed/picoclaw_fui/releases/latest/download/picoclaw_fui-android-international-universal.apk)
 2. **Создайте бота в Telegram** — напишите [@BotFather](https://t.me/BotFather), получите токен
 3. **Получите API-ключ Gemini** — [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys)
 
-#### 📥 Установка (одной командой)
+#### 📥 Установка в терминале (одной командой)
 
 Откройте Termux, вставьте команду и нажмите **Enter**:
 
