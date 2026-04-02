@@ -14,8 +14,9 @@ _Можете пропустить, только для энтузиастов_
 3. **Получите API-ключ Gemini** — [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys)
 
 ### Вариант №1 для систем Android, Windows, Linux, MacOS
-Прочтите документацию (PicoClaw)[https://github.com/sipeed/picoclaw] 
-(Установка приложения PicoClaw)[https://picoclaw.io/download/]
+Прочтите документацию (PicoClaw)[https://github.com/sipeed/picoclaw]
+
+Установка приложения (PicoClaw)[https://picoclaw.io/download/]
 
 ### Вариант №2 для Android систем
 Требования:
