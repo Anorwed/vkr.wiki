@@ -1,16 +1,14 @@
 ## Telegram-бот и PicoClaw
-_Можете пропустить, только для энтузиастов_
+‼️ _Можете пропустить, только для энтузиастов_
 
 **Разверните личного AI-ассистента Gemini-2.5(3)-flash на любом устройстве.**
 Данная версия не запускает никаких локальных ИИ-моделей, используя бесплатный API от Google
 
 #### 🔧 Подготовка
-
-‼️ **Пользователям в РФ**: Рекомендуется включить VPN перед началом для доступа к Telegram и Gemini API.
-
-1. **Установите Termux** — [скачать APK](https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3+github-debug_universal.apk)
-2. **Создайте бота в Telegram** — напишите [@BotFather](https://t.me/BotFather), получите токен (необходимо для Варианта №2)
-3. **Получите API-ключ Gemini** — [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys)
+1. **Пользователям в РФ**: Рекомендуется включить VPN перед началом для доступа к Telegram и Gemini API.
+2. **Установите Termux** — [скачать APK](https://github.com/termux/termux-app/releases/download/v0.118.3/termux-app_v0.118.3+github-debug_universal.apk)
+3. **Создайте бота в Telegram** — напишите [@BotFather](https://t.me/BotFather), получите токен (необходимо для Варианта №2)
+4. **Получите API-ключ Gemini** — [aistudio.google.com/api-keys](https://aistudio.google.com/api-keys)
 
 ### Вариант №1 для систем Android, Windows, Linux, MacOS
 Прочтите документацию [PicoClaw](https://github.com/sipeed/picoclaw)
